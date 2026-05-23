@@ -10,3 +10,17 @@ export interface Post {
   date: string
   content: ContentBlock[]
 }
+
+export interface SiteLink {
+  label: string
+  url: string
+  lang: string
+}
+
+export interface SiteSettings {
+  seoTitle: string
+  title: string
+  tagline: string
+  faviconPath: string
+  links: SiteLink[]
+}
