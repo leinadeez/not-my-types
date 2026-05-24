@@ -3,6 +3,8 @@ export type ContentBlock =
   | { type: 'image'; src: string; alt: string }
   | { type: 'gallery'; images: { src: string; id: string; alt: string }[] }
   | { type: 'list'; items: string[] }
+  | { type: 'video'; src: string; caption?: string }
+  | { type: 'embed'; url: string }
 
 export interface Post {
   id: string
