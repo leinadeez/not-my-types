@@ -31,6 +31,14 @@ export interface Post {
   reactions?: Reactions
 }
 
+export interface Page {
+  slug: string
+  title: string
+  content: ContentBlock[]
+  published: boolean
+  navOrder?: number
+}
+
 export interface SiteLink {
   label: string
   url: string
