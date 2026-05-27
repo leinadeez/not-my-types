@@ -12,6 +12,13 @@ export interface Tag {
   slug: string
 }
 
+export interface Reactions {
+  happy: number
+  sad: number
+  angry: number
+  laughing: number
+}
+
 export interface Post {
   id: string
   title: string
@@ -21,6 +28,7 @@ export interface Post {
   published?: boolean
   publishAt?: string
   unpublishAt?: string
+  reactions?: Reactions
 }
 
 export interface SiteLink {
