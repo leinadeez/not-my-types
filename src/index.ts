@@ -51,4 +51,5 @@ export interface SiteSettings {
   tagline: string
   faviconPath: string
   links: SiteLink[]
+  socials?: SiteLink[]
 }
