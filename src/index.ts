@@ -52,4 +52,5 @@ export interface SiteSettings {
   faviconPath: string
   links: SiteLink[]
   socials?: SiteLink[]
+  rssEnabled?: boolean
 }
