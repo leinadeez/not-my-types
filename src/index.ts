@@ -1,10 +1,17 @@
+export interface GalleryImage {
+  src: string
+  id: string
+  alt: string
+}
+
 export type ContentBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'image'; src: string; alt: string; spoiler?: boolean }
-  | { type: 'gallery'; images: { src: string; id: string; alt: string }[] }
+  | { type: 'gallery'; images: GalleryImage[] }
   | { type: 'list'; items: string[] }
   | { type: 'video'; src: string; caption?: string }
   | { type: 'embed'; url: string }
+  | { type: 'poll'; pollId: string; question: string; options: string[] }
 
 export interface Tag {
   id: string
@@ -26,6 +33,7 @@ export interface Post {
   content: ContentBlock[]
   tags?: Tag[]
   published?: boolean
+  pinned?: boolean
   publishAt?: string
   unpublishAt?: string
   reactions?: Reactions
@@ -45,6 +53,12 @@ export interface SiteLink {
   lang: string
 }
 
+export interface Recommendation {
+  name: string
+  url: string
+  description?: string
+}
+
 export interface SiteSettings {
   seoTitle: string
   title: string
@@ -53,4 +67,5 @@ export interface SiteSettings {
   links: SiteLink[]
   socials?: SiteLink[]
   rssEnabled?: boolean
+  recommendations?: Recommendation[]
 }
