@@ -4,11 +4,15 @@ export interface GalleryImage {
   alt: string
 }
 
+export interface IsotopeImage extends GalleryImage {
+  label?: string
+}
+
 export type ContentBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'image'; src: string; alt: string; spoiler?: boolean }
   | { type: 'gallery'; images: GalleryImage[] }
-  | { type: 'isotope'; images: GalleryImage[] }
+  | { type: 'isotope'; images: IsotopeImage[] }
   | { type: 'list'; items: string[] }
   | { type: 'video'; src: string; caption?: string }
   | { type: 'embed'; url: string }
