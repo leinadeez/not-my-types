@@ -8,6 +8,7 @@ export type ContentBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'image'; src: string; alt: string; spoiler?: boolean }
   | { type: 'gallery'; images: GalleryImage[] }
+  | { type: 'isotope'; images: GalleryImage[] }
   | { type: 'list'; items: string[] }
   | { type: 'video'; src: string; caption?: string }
   | { type: 'embed'; url: string }
