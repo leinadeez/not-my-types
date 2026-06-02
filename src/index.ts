@@ -73,4 +73,6 @@ export interface SiteSettings {
   socials?: SiteLink[]
   rssEnabled?: boolean
   recommendations?: Recommendation[]
+  twitchUsername?: string
+  steamId?: string
 }
