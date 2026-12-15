@@ -78,4 +78,6 @@ export interface SiteSettings {
   recommendations?: Recommendation[]
   twitchUsername?: string
   steamId?: string
+  /** WoW Forever character shown in the widget, e.g. "vanesta-stormbreaker" (first name and surname). */
+  wowCharacter?: string
 }
