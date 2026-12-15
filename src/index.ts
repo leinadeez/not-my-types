@@ -4,6 +4,9 @@ export interface GalleryImage {
   alt: string
 }
 
+/** What sits under the main gallery image: a strip of thumbnails or a row of dots. */
+export type GalleryNav = 'thumbs' | 'dots'
+
 export interface IsotopeImage extends GalleryImage {
   label?: string
 }
@@ -11,7 +14,7 @@ export interface IsotopeImage extends GalleryImage {
 export type ContentBlock =
   | { type: 'paragraph'; text: string }
   | { type: 'image'; src: string; alt: string; spoiler?: boolean }
-  | { type: 'gallery'; images: GalleryImage[] }
+  | { type: 'gallery'; images: GalleryImage[]; nav?: GalleryNav; loop?: boolean }
   | { type: 'isotope'; images: IsotopeImage[] }
   | { type: 'list'; items: string[] }
   | { type: 'video'; src: string; caption?: string }
